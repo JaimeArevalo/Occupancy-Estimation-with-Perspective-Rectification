@@ -1,0 +1,5 @@
+2025-10-10 02:12:22,829 | INFO | 🔍 Searching for JSON files in: /app/Original_Dataset_Labeling
+2025-10-10 02:12:37,767 | INFO | ✅ Results saved to: /app/Report/occupancy_results.csv
+2025-10-10 02:12:38,618 | INFO | generated new fontManager
+2025-10-10 02:12:39,960 | INFO | 📈 Boxplot successfully saved in: /app/Report
+2025-10-10 02:12:39,961 | INFO | 🎯 All done. Files generated inside the 'Report' folder.

@@ -1,0 +1,16 @@
+# === Python and virtual environments ===
+venv312/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+# === IDEs and system files ===
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# === Output and dataset folders ===
+Original_Dataset_Labeling/
+

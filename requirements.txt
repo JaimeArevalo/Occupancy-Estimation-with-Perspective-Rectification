@@ -1,0 +1,9 @@
+# Core scientific and image processing libraries
+opencv-python
+numpy
+matplotlib
+pandas
+
+# Utilities
+python-dotenv
+tdqm
